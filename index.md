@@ -2,6 +2,8 @@
 layout: index
 title: Home
 title_key: navigation.home
+stories_heading: "The History of the Psalmodia Cristiana"
+objects_heading: "Object Collection"
 ---
 
 {% assign lang = site.data.languages[site.telar_language] | default: site.data.languages.en %}
