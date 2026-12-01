@@ -20,3 +20,5 @@ objects_heading: "Object Collection"
 -->
 
 {{ lang.index_page.welcome | default: site.data.languages.en.index_page.welcome | markdownify }}
+
+Lorem ipsum...
