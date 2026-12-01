@@ -8,14 +8,8 @@ This project was created by Julian Tabri as his final project submission for HIS
 # Bibliography
 Candelaria, Lorenzo. "Bernardino de Sahagún's *Psalmodia Cristiana:* A Catholic Songbook from Sixteenth-Century New Spain." Journal of the American Musicological Society Vol. 67, No. 3 (2014): 619 – 684.
 
-
 # About Telar
 Telar (Spanish for "loom") is a static site generator built on Jekyll for digital storytelling and publishing small digital collections. It weaves IIIF images, video, audio, narrative text, and contextual layers into interactive visual exhibitions, with a card-stacking architecture, fluid scroll navigation, deep linking, and shareable URLs. It follows minimal computing principles: plain text authoring, static generation, and free hosting on GitHub Pages.
-
-<div class="alert alert-info" role="alert">
-<strong>Customize this page</strong><br>
-You can edit this about page by modifying the <code>telar-content/texts/pages/about.md</code> file in your repository. Add your own project description, credits, and acknowledgments to personalize your site. To localize for other languages, create a sister file alongside this one (for example, <code>acerca.md</code> for Spanish) with frontmatter <code>localized_for: about.md</code> and <code>language: &lt;lang_code&gt;</code>; the build picks the file matching <code>telar_language</code>.
-</div>
 
 ## Credits
 Telar is developed by Adelaida Ávila, Juan Cobo Betancourt, Natalie Cobo, Santiago Muñoz, and students and scholars at the [UCSB Archives, Memory, and Preservation Lab](https://ampl.clair.ucsb.edu), the UT Archives, Mapping, and Pedagogy Lab, and [Neogranadina](https://neogranadina.org).
