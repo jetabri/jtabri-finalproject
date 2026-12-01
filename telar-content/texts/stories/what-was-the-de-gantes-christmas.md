@@ -2,7 +2,7 @@
 title: "de Gante's Christmas Psalm"
 ---
 
-Beyond his attempts to replicate Nahua glyphs, de Gante also conducted musical efforts not dissimilar to Sahagún's Psalmodia. Recognizing that much Nahua deity worship consisted of song and dance, he wrote a Christian psalm entirely in the style of the areíto. This song was performed by a massive crowd at the convent of San Francisco el Grande's courtyard on Christmas Day around 1527, nearly six decades before the Psalmodia was completed.
+Beyond his attempts to replicate Nahua glyphs, de Gante also conducted musical efforts not dissimilar to Sahagún's _Psalmodia_. Recognizing that much Nahua deity worship consisted of song and dance, he wrote a Christian psalm entirely in the style of the _areíto_. This psalm was performed by a massive crowd at the convent of San Francisco el Grande's courtyard on Christmas Day around 1527, nearly six decades before the Psalmodia was completed.
 
 However, de Gante's psalm was ultimately limited in its effectiveness as an evangelization tool. Having not provided a standardized written repertoire, it was easy for native dancers to reincorporate pagan chants or other "seditious messages," much to the ire of ecclesiastical authorities.
 
