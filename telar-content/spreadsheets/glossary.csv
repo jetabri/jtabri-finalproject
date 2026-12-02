@@ -1,5 +1,9 @@
-term_id,title,definition,related_terms
-id_término,titulo,definición,términos_relacionados
+term_id,title,definition,related_terms,kind
+id_término,titulo,definición,términos_relacionados,
 # Make it lower-case and avoid spaces.,# Please provide a title — this is required.,"Panel content: write text here, paste markdown, or the name of an .md file in /telar-content/texts/glossary/ (the .md extension is required)"
 # Escríbelo en minúsculas y sin espacios.,# Incluye un título: este campo es obligatorio.,"Contenido del panel: escribe texto aquí, pega markdown, o indica un archivo .md en /telar-content/texts/glossary/ (la extensión .md es obligatoria)"
-untitled-term,Untitled term,,
+untitled-term,Areíto,"A form of traditional Nahua worship, consisting of thousands of costumed participants dancing and singing canticles in the massive grand plazas of temples. After the arrival of the Spanish, areítos continued to be practiced in the large _patios_ outside of colonial churches, but their pagan content came under heavy scrutiny. In looking for a way to adapt the Gospel in Nahua vernacular, Bernardino de Sahagún and other ecclesiastical authorities were inspired by the areíto.",,
+bernardino-de-sahag-n,Bernardino de Sahagún,"A 16th century Franciscan friar who lived in Spain and was known for his ethnographic studies of local Nahua populations, which consequently informed his projects in evangelization. Among his many works are the _Psalmodia Cristiana_ and the _Historia general de las cosas de Nueva España_, better known as the _Florentine Codex_.",,entity
+pedro-de-gante,Pedro de Gante,"A 16th century Franciscan friar who, like Bernardino de Sahagún, sought to evangelize the Nahua by adapting the Gospel to their vernacular language and traditional customs. Among his efforts in this field are the _Catecismo de la doctrina cristiana_ as well as an original psalm he composed in Nahuatl, which was performed in Mexico City in 1527.",,entity
+psalmodia-cristiana,Psalmodia Cristiana,"A collection of 333 psalms written in Nahuatl by Bernardino de Sahagún, first published in 1583. It stands out for its unique blend of Catholic doctrine and Nahua language, ritual, and conceptions of spirituality.",,source
+catecismo-de-la-doctrina-cristiana,Catecismo de la doctrina cristiana,"A 16th century manuscript composed by Pedro de Gante, in which he attempted to communicate the Bible by mimicking the traditional Nahua glyph writing style.",,source
