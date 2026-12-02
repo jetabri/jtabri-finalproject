@@ -6,4 +6,4 @@ In sum, the Psalmodia Cristiana and Sahagún's ethnographic studies were indeed 
 
 Yet, it is this exact methodology that sets the Psalmodia apart from so many other colonial conversion efforts. While others saw the Nahua's ancestral culture as something to be ignored or destroyed, Sahagún admired its beauty and recognized its spiritual value.
 
-In understanding the beauty and distinctiveness of this culture, Sahagún realized that Old World practices were insufficient conduits for the Gospel. Thus, he created the Psalmodia Cristiana, a bold project which blended the Iberian faith with Nahua practice to create a New Christianity for a New World.
+In understanding the beauty and distinctiveness of this culture, Sahagún realized that Old World practices were insufficient conduits for the Gospel. Thus, he created the Psalmodia Cristiana, a bold project which blended the Iberian faith with Nahua language and practice to create a New Christianity for a New World.
