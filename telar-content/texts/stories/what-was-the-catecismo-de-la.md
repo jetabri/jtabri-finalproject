@@ -6,4 +6,4 @@ This 16th century manuscript by Pedro de Gante offers a fascinating glimpse into
 
 Ultimately, the end result is rather rudimentary, and there is little indication that it was ever extensively used in evangelization efforts. Regardless, it evinces discourse among ecclesiastical authorities on how to evangelize indigenous communities through different vernacular modalities.
 ![](https://www.bne.es/sites/default/files/styles/imagen_sidebar_obra/public/repositorio-imagenes/catecismo-doctrina-cristiana-vitr26-9.jpg?itok=Tj4JRIwT)
-Catecisma de la Doctrina Cristiana, Pedro de Gante, 16th century
+Catecismo de la Doctrina Cristiana, Pedro de Gante, 16th century, courtesy of the Biblioteca Nacional de España

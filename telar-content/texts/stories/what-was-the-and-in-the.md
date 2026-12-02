@@ -7,4 +7,4 @@ In some of his original psalms, Sahagún directly evokes pre-Christian Nahua not
 In this way, Sahagún evokes not just the Nahua's traditional dancing style of worship, but also their spiritual conceptions of the natural environment to distill the message of the Gospel.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtSYT8wA39Gaf19IKctfqaRtvmtgT9DsfTlixEWPdKBYbtQSmfzxjmRHl_&s=10)
-A painting of wild turkeys from the Florentine Codex, artist unknown, 1577
+A painting of wild turkeys from the Florentine Codex, artist unknown, 1577, courtesy of the Biblioteca Medicea Laurenziana

@@ -9,4 +9,4 @@ However, de Gante's psalm was ultimately limited in its effectiveness as an evan
 Evidently, Sahagún was not the first to communicate the Gospel through Nahua vernacular, nor was he the first to do this in a musical modality. So, what sets apart the Psalmodia Cristiana?
 
 ![](https://upload.wikimedia.org/wikipedia/commons/0/08/Pedro_de_Gante.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
-Portrait of Pedro de Gante, author and date unknown
+A portrait of Pedro de Gante, author and date unknown, courtesy of Wikimedia Commons
